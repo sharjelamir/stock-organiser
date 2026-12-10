@@ -7,7 +7,7 @@ export interface Item {
   boughtPrice: Pence;
   soldPrice?: Pence;
   status: Status;
-  platform: Platform;
+  platform?: Platform;
 }
 
 type Pence = number;
